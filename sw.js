@@ -1,7 +1,7 @@
 // 公開版を、電波がなくても開けるようにする。通信できれば新しい版を出し、できないときと、4秒待っても届かないときは、前に開いた版を出す
 //   同じ住所（github.io）に置いた、ほかのアプリの控えには触れない
 'use strict';
-const HEAD = 'sosei-no-itte-', NAME = HEAD + 'ver01.00-9eb6d55a', TOP = new URL(self.registration.scope);
+const HEAD = 'sosei-no-itte-', NAME = HEAD + 'ver01.01-5ebbc31c', TOP = new URL(self.registration.scope);
 const FILES = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(
